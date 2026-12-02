@@ -4431,7 +4431,7 @@
       },
       "neutral": {
         "bg": {
-          "value": "{neutral.200}",
+          "value": "{neutral.100}",
           "type": "color",
           "$extensions": {
             "com.figma.scopes": [
@@ -4445,7 +4445,7 @@
           }
         },
         "fg": {
-          "value": "{text.tertiary}",
+          "value": "{text.quaternary}",
           "type": "color",
           "$extensions": {
             "com.figma.scopes": [
